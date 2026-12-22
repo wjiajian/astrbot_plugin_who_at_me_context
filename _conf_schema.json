@@ -1,0 +1,58 @@
+{
+  "mention_count": {
+    "description": "返回最近 @ 次数",
+    "type": "int",
+    "default": 3,
+    "slider": {
+      "min": 1,
+      "max": 10,
+      "step": 1
+    },
+    "hint": "每次查询最多返回最近几次 @ 你的记录（1–10）。"
+  },
+  "context_size": {
+    "description": "前后上下文条数",
+    "type": "int",
+    "default": 5,
+    "slider": {
+      "min": 0,
+      "max": 20,
+      "step": 1
+    },
+    "hint": "每次 @ 附带的前 N 条与后 N 条群消息数量（0–20），0 表示只看 @ 消息本身。"
+  },
+  "scan_limit": {
+    "description": "最多翻阅历史条数",
+    "type": "int",
+    "default": 1000,
+    "slider": {
+      "min": 200,
+      "max": 5000,
+      "step": 100
+    },
+    "hint": "单次查询最多向前翻阅的群消息条数（200–5000）。"
+  },
+  "cooldown_seconds": {
+    "description": "个人查询冷却时间（秒）",
+    "type": "int",
+    "default": 30,
+    "slider": {
+      "min": 0,
+      "max": 3600,
+      "step": 1
+    },
+    "hint": "同一用户两次查询之间的冷却秒数（0–3600），0 表示不限制；查询失败不计冷却。"
+  },
+  "include_at_all": {
+    "description": "包含 @全体成员",
+    "type": "bool",
+    "default": true,
+    "hint": "开启后，@全体成员 也会计入 @ 记录。"
+  },
+  "include_bot_at": {
+    "description": "包含机器人发出的 @",
+    "type": "bool",
+    "default": true,
+    "hint": "开启后，机器人自己发出的 @ 也会计入记录。"
+  }
+}
