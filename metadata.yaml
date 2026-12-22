@@ -3,6 +3,7 @@ author: wjiajian
 version: "1.0.0"
 desc: 群成员发送 /谁艾特我，实时翻阅本群历史，将最近几次 @ 你的消息连同前后上下文打包成一条 QQ 嵌套合并转发。
 display_name: 谁艾特我
+repo: https://github.com/wjiajian/astrbot_plugin_who_at_me_context
 category: utility
 support_platforms:
   - aiocqhttp
